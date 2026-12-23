@@ -1,6 +1,6 @@
 # Engineering health dashboard
 
-Generated: 2026-12-23 19:56Z
+Generated: 2026-12-23 22:43Z
 
 ## CI suites
 
@@ -22,7 +22,7 @@ Generated: 2026-12-23 19:56Z
 
 | Env×Cloud | Last deployed | SHA | Outcome | Pass 7d | Staleness |
 |---|---|---|---|---:|---|
-| `dev-azure` | 2026-07-17 00:28Z | `d70b7e6` | ✅ passed | 100% (1) | 3835h |
+| `dev-azure` | 2026-07-17 00:28Z | `d70b7e6` | ✅ passed | 100% (1) | 3838h |
 
 ## Code quality
 
@@ -37,7 +37,7 @@ Generated: 2026-12-23 19:56Z
 | Workflow | Last run | Outcome | Finding count |
 |---|---|---|---:|
 | `architecture-audit` | 2026-12-23 13:07Z | ✅ passed | 0 |
-| `audit-cis-kubernetes` | 2026-12-22 22:42Z | 🟠 error | 0 |
+| `audit-cis-kubernetes` | 2026-12-23 22:43Z | 🟠 error | 0 |
 | `audit-azure-security` | 2026-12-23 00:10Z | 🟠 error | 0 |
 
 ## Ops workflows
