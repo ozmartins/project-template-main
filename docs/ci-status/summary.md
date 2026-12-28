@@ -1,6 +1,6 @@
 # Engineering health dashboard
 
-Generated: 2026-12-28 08:02Z
+Generated: 2026-12-28 08:16Z
 
 ## CI suites
 
@@ -45,7 +45,7 @@ Generated: 2026-12-28 08:02Z
 | Workflow | Last run | Outcome |
 |---|---|---|
 | `pipeline-daily` | 2026-12-27 12:35Z | ✅ passed |
-| `monitor-actions` | 2026-12-28 01:12Z | ✅ passed |
+| `monitor-actions` | 2026-12-28 08:16Z | ✅ passed |
 | `validate-dsl-definitions` | 2026-06-25 02:06Z | 🟠 error |
 | `validate-ontology` | 2026-06-24 20:07Z | ❌ failed |
 
